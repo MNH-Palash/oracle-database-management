@@ -1,0 +1,17 @@
+# Sensitive/local files
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdb
+secrets/
+credentials/
+private-data/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
